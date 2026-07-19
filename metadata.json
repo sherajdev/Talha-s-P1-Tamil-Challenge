@@ -1,0 +1,6 @@
+{
+  "name": "Primary One Tamil Flashcards",
+  "description": "Interactive English-Tamil flashcard game for Singapore Primary One Tamil syllabus with audio pronunciation and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
